@@ -16,3 +16,6 @@
 [submodule "python-projects/kanban-task-manager"]
 	path = python-projects/kanban-task-manager
 	url = https://github.com/priya-veejay11/kanban-task-manager.git
+[submodule "python-projects/dangerous-writing-app"]
+	path = python-projects/dangerous-writing-app
+	url = https://github.com/priya-veejay11/dangerous-writing-app.git
