@@ -19,3 +19,6 @@
 [submodule "python-projects/dangerous-writing-app"]
 	path = python-projects/dangerous-writing-app
 	url = https://github.com/priya-veejay11/dangerous-writing-app.git
+[submodule "python-projects/amazon-price-tracker"]
+	path = python-projects/amazon-price-tracker
+	url = https://github.com/priya-veejay11/amazon-price-tracker.git
