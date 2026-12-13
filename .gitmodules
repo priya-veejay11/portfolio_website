@@ -22,3 +22,6 @@
 [submodule "python-projects/amazon-price-tracker"]
 	path = python-projects/amazon-price-tracker
 	url = https://github.com/priya-veejay11/amazon-price-tracker.git
+[submodule "python-projects/pdf-to-audiobook"]
+	path = python-projects/pdf-to-audiobook
+	url = https://github.com/priya-veejay11/pdf-to-audiobook.git
