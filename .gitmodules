@@ -25,3 +25,6 @@
 [submodule "python-projects/pdf-to-audiobook"]
 	path = python-projects/pdf-to-audiobook
 	url = https://github.com/priya-veejay11/pdf-to-audiobook.git
+[submodule "python-projects/image-color-extractor"]
+	path = python-projects/image-color-extractor
+	url = https://github.com/priya-veejay11/Image-Color-Extractor.git
